@@ -1,0 +1,273 @@
+
+/* ==============================
+   MAIN FOOTER
+============================== */
+
+.site-footer {
+  width: 100%;
+  background-color: #000000;
+  color: #ffffff;
+  padding: 75px 6.5% 20px;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ==============================
+   FOOTER COLUMNS
+============================== */
+
+.footer-main {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  column-gap: 45px;
+  align-items: start;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+/* Column headings */
+
+.footer-heading {
+  font-size: 16px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 32px 0;
+  line-height: 1.4;
+  cursor: default;
+  text-decoration: none;
+}
+
+/* Footer links list */
+
+.footer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+}
+
+.footer-list li {
+  margin: 0;
+  padding: 0;
+}
+
+/* Individual links */
+
+.footer-link {
+  display: inline;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.6;
+
+  text-decoration: none;
+  text-underline-offset: 5px;
+  text-decoration-thickness: 1px;
+
+  transition: text-decoration-color 0.2s ease;
+}
+
+/* Underline ONLY links on hover */
+
+.footer-link:hover {
+  text-decoration: underline;
+}
+
+/* Column headings never get underlined */
+
+.footer-heading:hover {
+  text-decoration: none;
+}
+
+/* ==============================
+   FOOTER DIVIDER
+============================== */
+
+.footer-divider {
+  width: 100%;
+  max-width: 1600px;
+  height: 1px;
+  background-color: #333333;
+
+  margin: 50px auto 35px;
+}
+
+/* ==============================
+   BOTTOM FOOTER
+============================== */
+
+.footer-bottom {
+  max-width: 1600px;
+  margin: 0 auto;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 35px;
+}
+
+.footer-bottom-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+/* Legal links */
+
+.footer-legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* Privacy choices */
+
+.privacy-choice {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.privacy-icon {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+
+  background-color: #ffffff;
+  color: #0866ff;
+
+  font-size: 13px;
+  font-weight: 800;
+}
+
+/* ==============================
+   SOCIAL MEDIA
+============================== */
+
+.footer-social {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.footer-social a {
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: 700;
+  text-decoration: none;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: opacity 0.2s ease;
+}
+
+.footer-social a:hover {
+  opacity: 0.65;
+}
+
+/* ==============================
+   COPYRIGHT
+============================== */
+
+.footer-copyright {
+  max-width: 1600px;
+  margin: 55px auto 0;
+
+  text-align: center;
+  color: #ffffff;
+
+  font-size: 14px;
+  font-weight: 400;
+}
+
+/* ==============================
+   TABLET RESPONSIVE
+============================== */
+
+@media (max-width: 1000px) {
+
+  .footer-main {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    row-gap: 50px;
+    column-gap: 35px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+  }
+
+}
+
+/* ==============================
+   MOBILE RESPONSIVE
+============================== */
+
+@media (max-width: 600px) {
+
+  .site-footer {
+    padding: 45px 6% 20px;
+  }
+
+  .footer-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 25px;
+    row-gap: 40px;
+  }
+
+  .footer-heading {
+    font-size: 14px;
+    margin-bottom: 22px;
+  }
+
+  .footer-list {
+    gap: 17px;
+  }
+
+  .footer-link {
+    font-size: 13px;
+  }
+
+  .footer-divider {
+    margin: 40px auto 25px;
+  }
+
+  .footer-bottom {
+    gap: 30px;
+  }
+
+  .footer-legal-links {
+    gap: 18px;
+  }
+
+  .footer-social {
+    gap: 25px;
+  }
+
+  .footer-social a {
+    font-size: 22px;
+  }
+
+  .footer-copyright {
+    margin-top: 40px;
+    font-size: 12px;
+  }
+
+}

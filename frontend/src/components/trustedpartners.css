@@ -1,0 +1,511 @@
+
+/* =========================================
+   MAIN SECTION
+========================================= */
+
+.trusted-partners {
+  width: 100%;
+  min-height: 580px;
+  background-color: #000;
+  color: #fff;
+  padding: clamp(35px, 5vw, 70px) clamp(18px, 4.2vw, 75px);
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  overflow: hidden;
+}
+
+/* =========================================
+   TOP SECTION
+========================================= */
+
+.trusted-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(25px, 4vw, 60px);
+  width: 100%;
+}
+
+/* LEFT INTRO */
+
+.trusted-intro {
+  flex: 0 1 280px;
+  min-width: 0;
+}
+
+.trusted-intro h3 {
+  font-size: clamp(15px, 1.2vw, 19px);
+  line-height: 1.55;
+  font-weight: 700;
+  margin: 0 0 18px;
+}
+
+.customer-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  text-decoration: none;
+  font-size: clamp(16px, 1.4vw, 21px);
+  font-weight: 700;
+  padding-bottom: 8px;
+  border-bottom: 3px solid #777;
+}
+
+.customer-link span {
+  font-size: 30px;
+  line-height: 20px;
+  transition: transform 0.3s ease;
+}
+
+.customer-link:hover span {
+  transform: translateX(6px);
+}
+
+/* =========================================
+   PARTNER LOGOS
+========================================= */
+
+.partner-logos {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1 1 0;
+  min-width: 0;
+  gap: clamp(15px, 2.5vw, 35px);
+}
+
+.partner-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  white-space: nowrap;
+  min-width: 0;
+}
+
+/* AIR CANADA */
+
+.air-canada {
+  gap: 13px;
+  font-size: clamp(17px, 1.8vw, 26px);
+  font-weight: 700;
+  letter-spacing: clamp(1px, 0.35vw, 5px);
+}
+
+.air-icon {
+  font-size: 30px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* TD BANK */
+
+.td-bank {
+  gap: 8px;
+  font-size: clamp(17px, 1.7vw, 24px);
+  font-weight: 700;
+}
+
+.td-box {
+  background: #fff;
+  color: #000;
+  padding: 2px 5px;
+  font-size: clamp(19px, 2vw, 28px);
+  font-weight: 900;
+}
+
+/* DELL TECHNOLOGIES */
+
+.dell {
+  gap: 7px;
+  font-size: clamp(19px, 2vw, 28px);
+  letter-spacing: -1.5px;
+}
+
+.dell strong {
+  font-weight: 900;
+  margin-right: 3px;
+}
+
+.dell-symbol {
+  font-size: clamp(26px, 2.7vw, 38px);
+  font-weight: 900;
+}
+
+/* MONEY */
+
+.money {
+  gap: 4px;
+  font-size: clamp(28px, 3vw, 43px);
+  font-weight: 300;
+  letter-spacing: -2px;
+}
+
+.money-symbol {
+  font-size: clamp(30px, 3.2vw, 46px);
+}
+
+.virgin-circle {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 33px;
+  height: 33px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  border: 1px solid white;
+  font-family: cursive;
+  font-size: 11px;
+  letter-spacing: -1px;
+}
+
+/* TELUS */
+
+.telus {
+  gap: 10px;
+  font-size: clamp(19px, 2vw, 28px);
+  letter-spacing: clamp(1px, 0.4vw, 6px);
+}
+
+.telus-symbol {
+  font-size: clamp(30px, 3vw, 42px);
+  font-style: italic;
+}
+
+/* =========================================
+   HERO CONTENT
+========================================= */
+
+.trusted-hero {
+  text-align: center;
+  margin: clamp(65px, 7vw, 95px) auto 0;
+  width: 100%;
+  max-width: 1100px;
+}
+
+.trusted-hero h1 {
+  font-size: clamp(30px, 3.2vw, 50px);
+  font-weight: 800;
+  line-height: 1.22;
+  letter-spacing: -1.2px;
+  margin: 0 auto 25px;
+  max-width: 1000px;
+  text-wrap: balance;
+}
+
+.trusted-hero p {
+  font-size: clamp(16px, 1.5vw, 27px);
+  font-weight: 400;
+  line-height: 1.5;
+  margin: 0 auto 42px;
+  max-width: 850px;
+}
+
+.explore-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 260px;
+  min-height: 60px;
+  padding: 12px 30px;
+  border: 2px solid #fff;
+  border-radius: 11px;
+  color: #fff;
+  text-decoration: none;
+  font-size: clamp(16px, 1.4vw, 21px);
+  font-weight: 700;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+.explore-button:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+/* =========================================
+   SMALL DESKTOP / LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .trusted-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 35px;
+  }
+
+  .trusted-intro {
+    flex: none;
+    width: 100%;
+  }
+
+  .partner-logos {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    row-gap: 30px;
+  }
+
+  .partner-logo {
+    flex: 0 1 auto;
+  }
+
+  .trusted-hero {
+    margin-top: 75px;
+  }
+}
+
+/* =========================================
+   TABLETS
+========================================= */
+
+@media (max-width: 768px) {
+  .trusted-partners {
+    min-height: auto;
+    padding: 45px 5%;
+  }
+
+  .trusted-top {
+    gap: 30px;
+  }
+
+  .partner-logos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    justify-items: center;
+    align-items: center;
+    gap: 30px 15px;
+  }
+
+  .partner-logo {
+    max-width: 100%;
+  }
+
+  .trusted-hero {
+    margin-top: 65px;
+  }
+
+  .trusted-hero h1 {
+    font-size: clamp(30px, 5vw, 40px);
+    letter-spacing: -0.8px;
+  }
+
+  .trusted-hero p {
+    font-size: 18px;
+    margin-bottom: 32px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .trusted-partners {
+    padding: 38px 22px 48px;
+  }
+
+  .trusted-intro h3 {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+  }
+
+  .customer-link {
+    font-size: 17px;
+    gap: 8px;
+  }
+
+  .customer-link span {
+    font-size: 25px;
+  }
+
+  .partner-logos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 10px;
+    width: 100%;
+  }
+
+  .partner-logo {
+    white-space: nowrap;
+    max-width: 100%;
+  }
+
+  .air-canada {
+    gap: 7px;
+    font-size: 17px;
+    letter-spacing: 1px;
+  }
+
+  .air-icon {
+    width: 27px;
+    height: 27px;
+    font-size: 23px;
+  }
+
+  .td-bank {
+    font-size: 18px;
+  }
+
+  .td-box {
+    font-size: 21px;
+  }
+
+  .dell {
+    font-size: 20px;
+  }
+
+  .dell-symbol {
+    font-size: 27px;
+  }
+
+  .money {
+    font-size: 31px;
+  }
+
+  .money-symbol {
+    font-size: 34px;
+  }
+
+  .virgin-circle {
+    width: 27px;
+    height: 27px;
+    font-size: 9px;
+  }
+
+  .telus {
+    font-size: 20px;
+    gap: 6px;
+    letter-spacing: 2px;
+  }
+
+  .telus-symbol {
+    font-size: 30px;
+  }
+
+  .trusted-hero {
+    margin-top: 60px;
+  }
+
+  .trusted-hero h1 {
+    font-size: clamp(27px, 7vw, 34px);
+    line-height: 1.25;
+    letter-spacing: -0.7px;
+    margin-bottom: 20px;
+  }
+
+  .trusted-hero p {
+    font-size: 16px;
+    line-height: 1.65;
+    margin-bottom: 28px;
+  }
+
+  .explore-button {
+    min-width: 220px;
+    min-height: 54px;
+    padding: 10px 22px;
+    font-size: 16px;
+    border-radius: 9px;
+  }
+}
+
+/* =========================================
+   EXTRA SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .trusted-partners {
+    padding: 32px 16px 40px;
+  }
+
+  .partner-logos {
+    column-gap: 5px;
+    row-gap: 25px;
+  }
+
+  .air-canada {
+    font-size: 14px;
+    gap: 5px;
+  }
+
+  .air-icon {
+    width: 24px;
+    height: 24px;
+    font-size: 19px;
+  }
+
+  .td-bank {
+    font-size: 15px;
+  }
+
+  .td-box {
+    font-size: 18px;
+  }
+
+  .dell {
+    font-size: 17px;
+    gap: 4px;
+  }
+
+  .dell-symbol {
+    font-size: 23px;
+  }
+
+  .money {
+    font-size: 27px;
+  }
+
+  .telus {
+    font-size: 17px;
+    gap: 4px;
+  }
+
+  .telus-symbol {
+    font-size: 26px;
+  }
+
+  .trusted-hero {
+    margin-top: 50px;
+  }
+
+  .trusted-hero h1 {
+    font-size: 27px;
+  }
+
+  .trusted-hero p {
+    font-size: 15px;
+  }
+
+  .explore-button {
+    min-width: 200px;
+  }
+}
+
+/* =========================================
+   LARGE SCREENS
+========================================= */
+
+@media (min-width: 1600px) {
+  .trusted-partners {
+    padding-left: max(4.2%, calc((100% - 1500px) / 2));
+    padding-right: max(4.2%, calc((100% - 1500px) / 2));
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .customer-link span,
+  .explore-button {
+    transition: none;
+  }
+}

@@ -1,0 +1,141 @@
+/* Announcement Bar */
+
+.announcement-bar {
+  width: 100%;
+  height: 72px;
+
+  background: linear-gradient(
+    105deg,
+    #b32fe0 0%,
+    #a12cdd 45%,
+    #7028d5 100%
+  );
+
+  border-top: 3px solid #171717;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* Inner Content */
+
+.announcement-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 44px;
+
+  width: 100%;
+  padding: 0 20px;
+}
+
+/* Main Announcement Text */
+
+.announcement-text {
+  margin: 0;
+
+  color: #ffffff;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.2;
+
+  letter-spacing: -0.5px;
+  white-space: nowrap;
+}
+
+/* Learn More Link */
+
+.announcement-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 15px;
+
+  color: #ffffff;
+  text-decoration: none;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 19px;
+  font-weight: 700;
+
+  white-space: nowrap;
+
+  transition: opacity 0.2s ease;
+}
+
+/* Underline */
+
+.announcement-link span {
+  border-bottom: 3px solid #ffffff;
+  padding-bottom: 7px;
+}
+
+/* Arrow */
+
+.announcement-link svg {
+  display: block;
+  flex-shrink: 0;
+
+  transition: transform 0.2s ease;
+}
+
+/* Hover Effect */
+
+.announcement-link:hover {
+  opacity: 0.85;
+}
+
+.announcement-link:hover svg {
+  transform: translateX(5px);
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  .announcement-bar {
+    min-height: 72px;
+    height: auto;
+    padding: 12px 10px;
+  }
+
+  .announcement-content {
+    gap: 12px;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .announcement-text {
+    font-size: 14px;
+    white-space: normal;
+    line-height: 1.4;
+  }
+
+  .announcement-link {
+    font-size: 14px;
+    gap: 10px;
+  }
+
+  .announcement-link span {
+    padding-bottom: 4px;
+    border-bottom-width: 2px;
+  }
+
+  .announcement-link svg {
+    width: 20px;
+    height: 15px;
+  }
+}
+
+@media (max-width: 380px) {
+  .announcement-text {
+    font-size: 12px;
+  }
+}
