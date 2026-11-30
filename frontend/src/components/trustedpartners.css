@@ -1,4 +1,3 @@
-
 /* =========================================
    MAIN SECTION
 ========================================= */
@@ -508,4 +507,322 @@
   .explore-button {
     transition: none;
   }
+}
+
+
+
+
+
+/* =========================================
+   PLATFORM EXPLORER SECTION
+========================================= */
+
+.platform-explorer {
+  width: 100%;
+  min-height: 750px;
+  background: #000;
+  color: #fff;
+  padding: 20px 4.25% 100px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* TOP BUTTON */
+
+.platform-heading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 55px;
+}
+
+.platform-main-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 290px;
+  height: 64px;
+  padding: 0 30px;
+  border: 2px solid #fff;
+  border-radius: 11px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 21px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.platform-main-button:hover {
+  background: #fff;
+  color: #000;
+}
+
+/* MAIN CONTENT */
+
+.platform-content {
+  display: grid;
+  grid-template-columns: 31% 69%;
+  width: 100%;
+  align-items: start;
+  gap: 0;
+}
+
+/* =========================================
+   LEFT PLATFORM LIST
+========================================= */
+
+.platform-list {
+  width: 100%;
+  padding-right: 55px;
+  box-sizing: border-box;
+}
+
+.platform-item {
+  width: 100%;
+  padding: 25px 0 24px;
+  border-bottom: 1px solid #686868;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* ITEM HEADING */
+
+.platform-item-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.platform-icon {
+  color: #777;
+  font-size: 31px;
+  line-height: 1;
+  width: 28px;
+  min-width: 28px;
+  text-align: center;
+  transition: color 0.3s ease;
+}
+
+.platform-item-heading h3 {
+  margin: 0;
+  color: #a5a5a5;
+  font-size: 23px;
+  font-weight: 750;
+  line-height: 1.3;
+  transition: color 0.3s ease;
+}
+
+/* ACTIVE ITEM */
+
+.platform-item.active .platform-icon {
+  color: #1769ff;
+}
+
+.platform-item.active .platform-item-heading h3 {
+  color: #fff;
+}
+
+/* DESCRIPTION */
+
+.platform-item-details {
+  padding-top: 15px;
+  animation: platformFade 0.3s ease;
+}
+
+.platform-item-details p {
+  color: #f0f0f0;
+  font-size: 19px;
+  line-height: 1.65;
+  font-weight: 400;
+  margin: 0 0 18px;
+  max-width: 480px;
+}
+
+/* LEARN MORE */
+
+.platform-learn-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  text-decoration: none;
+  padding-bottom: 7px;
+  border-bottom: 1px solid #888;
+  transition: all 0.3s ease;
+}
+
+.platform-learn-more span {
+  font-size: 27px;
+  line-height: 18px;
+  transition: transform 0.3s ease;
+}
+
+.platform-learn-more:hover span {
+  transform: translateX(6px);
+}
+
+/* =========================================
+   RIGHT IMAGE AREA
+========================================= */
+
+.platform-image-area {
+  width: 100%;
+  min-width: 0;
+  padding-top: 110px;
+  box-sizing: border-box;
+}
+
+.platform-image-placeholder {
+  width: 100%;
+  min-height: 550px;
+  overflow: hidden;
+  background: transparent;
+  border-radius: 2px;
+}
+
+/* When you add your image */
+
+.platform-image-placeholder img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* ANIMATION */
+
+@keyframes platformFade {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   RESPONSIVE - LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+
+  .platform-content {
+    grid-template-columns: 38% 62%;
+  }
+
+  .platform-list {
+    padding-right: 35px;
+  }
+
+  .platform-item-heading h3 {
+    font-size: 20px;
+  }
+
+  .platform-item-details p {
+    font-size: 17px;
+  }
+
+  .platform-image-area {
+    padding-top: 120px;
+  }
+
+}
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+  .platform-explorer {
+    padding: 25px 5% 70px;
+  }
+
+  .platform-content {
+    grid-template-columns: 1fr;
+  }
+
+  .platform-list {
+    padding-right: 0;
+  }
+
+  .platform-image-area {
+    padding-top: 40px;
+  }
+
+  .platform-image-placeholder {
+    min-height: 350px;
+  }
+
+  .platform-item-heading h3 {
+    font-size: 21px;
+  }
+
+}
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .platform-explorer {
+    padding: 20px 22px 50px;
+  }
+
+  .platform-heading {
+    margin-bottom: 35px;
+  }
+
+  .platform-main-button {
+    min-width: 230px;
+    height: 55px;
+    font-size: 17px;
+  }
+
+  .platform-item {
+    padding: 21px 0;
+  }
+
+  .platform-item-heading {
+    gap: 10px;
+  }
+
+  .platform-icon {
+    font-size: 26px;
+    width: 25px;
+    min-width: 25px;
+  }
+
+  .platform-item-heading h3 {
+    font-size: 18px;
+  }
+
+  .platform-item-details {
+    padding-top: 12px;
+  }
+
+  .platform-item-details p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .platform-learn-more {
+    font-size: 16px;
+  }
+
+  .platform-image-area {
+    padding-top: 30px;
+  }
+
+  .platform-image-placeholder {
+    min-height: 220px;
+  }
+
 }
