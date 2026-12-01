@@ -3,6 +3,8 @@ import Navbar from "../components/Navbar";
 import AnnouncementBar from "../components/Announcementbar";
 import Hero from "../components/Hero";
 import TrustedPartners from "../components/trustedpartners";
+import Unified from "../components/unified";
+import Observelity from "../components/Observelity";
 import Footer from "../components/footer";
 
 export default function HomePage() {
@@ -15,11 +17,19 @@ export default function HomePage() {
       <AnnouncementBar />
 
       <main className="homepage-content">
+
         {/* Hero Section */}
         <Hero />
 
         {/* Trusted Partners Section */}
         <TrustedPartners />
+
+        {/* Unified Section */}
+        <Unified />
+
+        {/* Observelity Section */}
+        <Observelity />
+
       </main>
 
       {/* Footer */}

@@ -1,0 +1,574 @@
+
+/* ============================================
+   MAIN UNIFIED SECTION
+============================================ */
+
+.unified-main-section {
+  width: 100%;
+  background-color: #ffffff;
+  box-sizing: border-box;
+}
+
+
+/* ============================================
+   FIRST SECTION - INTRODUCTION
+============================================ */
+
+.unified-intro-section {
+  width: 100%;
+  min-height: 360px;
+
+  padding: 100px 25px 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  background-color: #ffffff;
+
+  box-sizing: border-box;
+}
+
+
+/* Intro Container */
+
+.unified-intro-container {
+  width: 100%;
+  max-width: 1100px;
+
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+}
+
+
+/* Main Heading */
+
+.unified-intro-heading {
+  margin: 0;
+  padding: 0;
+
+  color: #000000;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 50px;
+  font-weight: 800;
+
+  line-height: 1.25;
+  letter-spacing: -1.2px;
+
+  text-align: center;
+}
+
+
+/* Main Description */
+
+.unified-intro-description {
+  margin: 24px 0 0;
+  padding: 0;
+
+  color: #111111;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 27px;
+  font-weight: 400;
+
+  line-height: 1.4;
+
+  text-align: center;
+}
+
+
+/* ============================================
+   SECOND SECTION - TECHNOLOGY INTEGRATIONS
+============================================ */
+
+.unified-integrations-section {
+  width: 100%;
+
+  padding: 95px 40px 80px;
+
+  background-color: #ffffff;
+
+  display: flex;
+  justify-content: center;
+
+  box-sizing: border-box;
+}
+
+
+/* Integrations Container */
+
+.unified-integrations-container {
+  width: 100%;
+  max-width: 1420px;
+
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  box-sizing: border-box;
+}
+
+
+/* ============================================
+   INTEGRATION HEADING
+============================================ */
+
+.unified-integrations-heading {
+  width: 100%;
+
+  margin: 0 0 48px;
+  padding: 0;
+
+  color: #000000;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 23px;
+  font-weight: 800;
+
+  line-height: 1.4;
+  letter-spacing: -0.3px;
+
+  text-align: center;
+}
+
+
+/* ============================================
+   TECHNOLOGY LOGO ROW
+============================================ */
+
+.unified-technology-row {
+  width: 100%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 20px;
+
+  box-sizing: border-box;
+}
+
+
+/* ============================================
+   DYNATRACE LOGO
+============================================ */
+
+.unified-dynatrace-logo {
+  width: 64px;
+  height: 64px;
+
+  flex: 0 0 64px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-color: transparent;
+}
+
+
+.unified-dynatrace-logo img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+}
+
+
+/* ============================================
+   INDIVIDUAL TECHNOLOGY CARDS
+============================================ */
+
+.unified-technology-card {
+  width: 58px;
+  height: 58px;
+
+  flex: 0 0 58px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-color: #ffffff;
+
+  border: 1px solid #f0f0f0;
+  border-radius: 15px;
+
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.045);
+
+  box-sizing: border-box;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+
+/* Technology Images */
+
+.unified-technology-card img {
+  display: block;
+
+  width: 78%;
+  height: 78%;
+
+  object-fit: contain;
+}
+
+
+/* Technology Card Hover */
+
+.unified-technology-card:hover {
+  transform: translateY(-4px);
+
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.10);
+}
+
+
+/* ============================================
+   EXPLORE HUB BUTTON CONTAINER
+============================================ */
+
+.unified-explore-container {
+  width: 100%;
+
+  margin-top: 63px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+/* ============================================
+   EXPLORE HUB BUTTON
+============================================ */
+
+.unified-explore-button {
+  width: 249px;
+  height: 64px;
+
+  padding: 0 25px;
+
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+
+  background-color: #ffffff;
+  color: #000000;
+
+  border: 2px solid #000000;
+  border-radius: 11px;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 21px;
+  font-weight: 600;
+
+  line-height: 1;
+  text-align: center;
+  text-decoration: none;
+
+  box-sizing: border-box;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+
+/* Button Hover */
+
+.unified-explore-button:hover {
+  background-color: #000000;
+  color: #ffffff;
+  border-color: #000000;
+}
+
+
+/* Button Keyboard Focus */
+
+.unified-explore-button:focus-visible {
+  outline: 3px solid #777777;
+  outline-offset: 4px;
+}
+
+
+/* ============================================
+   LARGE DESKTOP
+============================================ */
+
+@media (min-width: 1600px) {
+
+  .unified-intro-section {
+    min-height: 360px;
+  }
+
+  .unified-integrations-container {
+    max-width: 1420px;
+  }
+
+}
+
+
+/* ============================================
+   LAPTOP RESPONSIVE
+============================================ */
+
+@media (max-width: 1350px) {
+
+  .unified-intro-heading {
+    font-size: 46px;
+  }
+
+  .unified-intro-description {
+    font-size: 25px;
+  }
+
+  .unified-integrations-section {
+    padding-left: 35px;
+    padding-right: 35px;
+  }
+
+  .unified-technology-row {
+    gap: 15px;
+  }
+
+  .unified-technology-card {
+    width: 55px;
+    height: 55px;
+    flex-basis: 55px;
+  }
+
+  .unified-dynatrace-logo {
+    width: 60px;
+    height: 60px;
+    flex-basis: 60px;
+  }
+
+}
+
+
+/* ============================================
+   TABLET RESPONSIVE
+============================================ */
+
+@media (max-width: 1024px) {
+
+  .unified-intro-section {
+    min-height: 310px;
+    padding: 85px 30px 0;
+  }
+
+  .unified-intro-heading {
+    font-size: 40px;
+    line-height: 1.25;
+  }
+
+  .unified-intro-description {
+    font-size: 22px;
+    margin-top: 20px;
+  }
+
+  .unified-integrations-section {
+    padding: 75px 30px 65px;
+  }
+
+  .unified-integrations-heading {
+    font-size: 21px;
+    line-height: 1.45;
+    margin-bottom: 40px;
+  }
+
+  .unified-technology-row {
+    max-width: 800px;
+
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 28px 30px;
+  }
+
+  .unified-technology-card {
+    width: 58px;
+    height: 58px;
+    flex-basis: 58px;
+  }
+
+  .unified-dynatrace-logo {
+    width: 60px;
+    height: 60px;
+    flex-basis: 60px;
+  }
+
+  .unified-explore-container {
+    margin-top: 50px;
+  }
+
+}
+
+
+/* ============================================
+   MOBILE RESPONSIVE
+============================================ */
+
+@media (max-width: 768px) {
+
+  .unified-intro-section {
+    min-height: auto;
+    padding: 70px 22px 0;
+  }
+
+  .unified-intro-heading {
+    font-size: 34px;
+    line-height: 1.25;
+    letter-spacing: -0.6px;
+  }
+
+  .unified-intro-description {
+    font-size: 19px;
+    line-height: 1.5;
+    margin-top: 18px;
+  }
+
+  .unified-integrations-section {
+    padding: 85px 22px 55px;
+  }
+
+  .unified-integrations-heading {
+    font-size: 19px;
+    line-height: 1.5;
+    margin-bottom: 35px;
+  }
+
+  .unified-technology-row {
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    justify-items: center;
+    align-items: center;
+
+    gap: 25px 15px;
+  }
+
+  .unified-dynatrace-logo {
+    width: 55px;
+    height: 55px;
+    flex: initial;
+  }
+
+  .unified-technology-card {
+    width: 55px;
+    height: 55px;
+    flex: initial;
+
+    border-radius: 13px;
+  }
+
+  .unified-explore-container {
+    margin-top: 45px;
+  }
+
+  .unified-explore-button {
+    width: 230px;
+    height: 60px;
+    font-size: 19px;
+  }
+
+}
+
+
+/* ============================================
+   SMALL MOBILE
+============================================ */
+
+@media (max-width: 480px) {
+
+  .unified-intro-section {
+    padding: 55px 18px 0;
+  }
+
+  .unified-intro-heading {
+    font-size: 27px;
+    line-height: 1.25;
+    letter-spacing: -0.4px;
+  }
+
+  .unified-intro-heading br {
+    display: none;
+  }
+
+  .unified-intro-description {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-top: 16px;
+  }
+
+  .unified-integrations-section {
+    padding: 75px 18px 45px;
+  }
+
+  .unified-integrations-heading {
+    font-size: 17px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+  }
+
+  .unified-technology-row {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px 12px;
+  }
+
+  .unified-dynatrace-logo {
+    width: 52px;
+    height: 52px;
+  }
+
+  .unified-technology-card {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+  }
+
+  .unified-explore-container {
+    margin-top: 38px;
+  }
+
+  .unified-explore-button {
+    width: 210px;
+    height: 56px;
+    font-size: 17px;
+  }
+
+}
+
+
+/* ============================================
+   REDUCED MOTION ACCESSIBILITY
+============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .unified-technology-card,
+  .unified-explore-button {
+    transition: none;
+  }
+
+  .unified-technology-card:hover {
+    transform: none;
+  }
+
+}

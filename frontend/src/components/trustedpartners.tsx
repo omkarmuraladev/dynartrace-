@@ -136,20 +136,6 @@ const TrustedPartners: React.FC = () => {
           </a>
         </div>
 
-      {/* </section> */}
-
-      {/* PLATFORM EXPLORER SECTION */}
-
-      {/* <section className="platform-explorer" id="platform"> */}
-
-        {/* CENTER BUTTON */}
-
-        {/* <div className="platform-heading">
-          <a href="#platform-list" className="platform-main-button">
-            Explore the platform
-          </a>
-        </div> */}
-
         {/* PLATFORM CONTENT */}
 
         <div className="platform-content" id="platform-list">
@@ -204,11 +190,9 @@ const TrustedPartners: React.FC = () => {
             {/* Add your image here */}
 
             <div className="platform-image-placeholder">
-              
-                Example:
 
                 <img
-                  src="/images/platform-dashboard.png"
+                  src="https://cdn.dm.dynatrace.com/assets/Marketing/content-images/sol-ai-observability.png?_gl=1*gnoo45*_gcl_au*MzUwNzYzNTU0LjE3OTU2OTAzNDg.*_ga*MTEzNTY5MjkzMi4xNzk1NjkwMzQ4*_ga_1MEMV02JXV*czE3OTYwMTA1NjIkbzEkZzEkdDE3OTYwMTIzNjYkajMxJGwwJGgw"
                   alt="Platform Dashboard"
                 />
              

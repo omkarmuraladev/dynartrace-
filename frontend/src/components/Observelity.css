@@ -1,0 +1,293 @@
+
+/* =================================
+   OBSER VELITY MAIN SECTION
+================================= */
+
+.observelity-section {
+  width: 100%;
+  min-height: 680px;
+  background: #000000;
+  color: #ffffff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 80px 6%;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* =================================
+   MAIN CONTAINER
+================================= */
+
+.observelity-container {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1.2fr 0.9fr;
+  align-items: center;
+  column-gap: 65px;
+}
+
+/* =================================
+   LEFT CONTENT
+================================= */
+
+.observelity-content {
+  width: 100%;
+  max-width: 700px;
+}
+
+/* =================================
+   QUOTATION
+================================= */
+
+.observelity-quote {
+  margin: 0 0 28px;
+
+  color: #ffffff;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 1.45;
+  letter-spacing: -0.5px;
+}
+
+.observelity-quote strong {
+  font-weight: 700;
+}
+
+/* =================================
+   AUTHOR
+================================= */
+
+.observelity-author {
+  margin: 0 0 25px;
+
+  color: #ffffff;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.observelity-author strong {
+  font-weight: 700;
+}
+
+/* =================================
+   DESCRIPTION
+================================= */
+
+.observelity-description {
+  margin: 0 0 32px;
+
+  color: #ffffff;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+/* =================================
+   LEARN MORE BUTTON
+================================= */
+
+.observelity-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 165px;
+  height: 54px;
+  padding: 0 25px;
+
+  background: #ffffff;
+  color: #000000;
+
+  border: none;
+  border-radius: 9px;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+
+  text-decoration: none;
+  cursor: pointer;
+
+  transition: background 0.3s ease,
+              transform 0.3s ease;
+}
+
+.observelity-button:hover {
+  background: #e5e5e5;
+  transform: translateY(-2px);
+}
+
+/* =================================
+   RIGHT IMAGE
+================================= */
+
+.observelity-image-wrapper {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.observelity-image {
+  display: block;
+
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+
+  object-fit: contain;
+}
+
+/* =================================
+   LARGE DESKTOP
+================================= */
+
+@media screen and (max-width: 1440px) {
+
+  .observelity-container {
+    max-width: 1150px;
+    column-gap: 50px;
+  }
+
+  .observelity-quote {
+    font-size: 28px;
+  }
+
+  .observelity-author,
+  .observelity-description {
+    font-size: 19px;
+  }
+
+}
+
+/* =================================
+   TABLET
+================================= */
+
+@media screen and (max-width: 1024px) {
+
+  .observelity-section {
+    min-height: auto;
+    padding: 70px 5%;
+  }
+
+  .observelity-container {
+    grid-template-columns: 1.1fr 0.9fr;
+    column-gap: 30px;
+  }
+
+  .observelity-quote {
+    font-size: 25px;
+    line-height: 1.45;
+  }
+
+  .observelity-author,
+  .observelity-description {
+    font-size: 18px;
+  }
+
+  .observelity-button {
+    min-width: 150px;
+    height: 50px;
+    font-size: 17px;
+  }
+
+  .observelity-image {
+    max-width: 400px;
+  }
+
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media screen and (max-width: 767px) {
+
+  .observelity-section {
+    min-height: auto;
+    padding: 55px 24px;
+  }
+
+  .observelity-container {
+    grid-template-columns: 1fr;
+    row-gap: 35px;
+  }
+
+  .observelity-content {
+    max-width: 100%;
+  }
+
+  .observelity-quote {
+    font-size: 23px;
+    line-height: 1.5;
+    letter-spacing: -0.3px;
+    margin-bottom: 22px;
+  }
+
+  .observelity-author {
+    font-size: 17px;
+    margin-bottom: 20px;
+  }
+
+  .observelity-description {
+    font-size: 17px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+  }
+
+  .observelity-button {
+    min-width: 145px;
+    height: 48px;
+    font-size: 16px;
+  }
+
+  .observelity-image-wrapper {
+    width: 100%;
+  }
+
+  .observelity-image {
+    max-width: 400px;
+  }
+
+}
+
+/* =================================
+   SMALL MOBILE
+================================= */
+
+@media screen and (max-width: 480px) {
+
+  .observelity-section {
+    padding: 45px 20px;
+  }
+
+  .observelity-quote {
+    font-size: 21px;
+  }
+
+  .observelity-author,
+  .observelity-description {
+    font-size: 16px;
+  }
+
+  .observelity-image {
+    max-width: 100%;
+  }
+
+}
