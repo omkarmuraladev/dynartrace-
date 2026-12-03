@@ -1,0 +1,797 @@
+
+/* =========================================
+   CUSTOMER IMPACT SECTION
+========================================= */
+
+.customer-impact {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 110px 40px 60px;
+  box-sizing: border-box;
+}
+
+.customer-impact-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* Heading */
+
+.customer-impact-heading {
+  color: #000000;
+  font-size: 48px;
+  font-weight: 750;
+  line-height: 1.3;
+  letter-spacing: -1.2px;
+
+  margin: 0 0 23px;
+  max-width: 900px;
+}
+
+/* Description */
+
+.customer-impact-description {
+  color: #111111;
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 1.5;
+
+  margin: 0 0 40px;
+}
+
+/* Button */
+
+.customer-impact-button {
+  background-color: #ffffff;
+  color: #000000;
+
+  border: 2px solid #000000;
+  border-radius: 11px;
+
+  padding: 17px 38px;
+
+  font-size: 21px;
+  font-weight: 600;
+  font-family: inherit;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.customer-impact-button:hover {
+  background-color: #000000;
+  color: #ffffff;
+  border-color: #000000;
+}
+
+
+/* =========================================
+   CUSTOMER REPORTS SECTION
+========================================= */
+
+.customer-reports {
+  width: 100%;
+  background-color: #ffffff;
+
+  /* Space between first and second designs */
+  padding: 90px 40px 100px;
+
+  box-sizing: border-box;
+}
+
+.customer-reports-container {
+  width: 100%;
+  max-width: 1530px;
+  margin: 0 auto;
+}
+
+/* Three-column layout */
+
+.reports-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+
+  align-items: stretch;
+}
+
+/* Individual Card */
+
+.report-card {
+  width: 100%;
+  min-width: 0;
+
+  background-color: #ffffff;
+
+  border-radius: 12px;
+  overflow: hidden;
+
+  border: 1px solid #eeeeee;
+
+  box-shadow:
+    0 5px 12px rgba(0, 0, 0, 0.09),
+    0 2px 5px rgba(0, 0, 0, 0.04);
+
+  display: flex;
+  flex-direction: column;
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.report-card:hover {
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 10px 22px rgba(0, 0, 0, 0.12);
+}
+
+
+/* =========================================
+   REPORT IMAGE AREAS
+========================================= */
+
+.report-image {
+  width: 100%;
+  height: 275px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+  position: relative;
+}
+
+
+/* Gartner Image */
+
+.report-image-gartner {
+  background:
+    radial-gradient(ellipse at 78% 25%, #7244d9 0%, transparent 40%),
+    radial-gradient(ellipse at 15% 0%, #0069d9 0%, transparent 35%),
+    radial-gradient(ellipse at 65% 100%, #5427a5 0%, transparent 45%),
+    linear-gradient(120deg, #06152c, #101a53 55%, #242b88);
+}
+
+.gartner-glow {
+  position: absolute;
+  inset: 0;
+
+  background:
+    radial-gradient(circle at 30% 15%, rgba(0, 130, 255, 0.65), transparent 8%),
+    radial-gradient(circle at 70% 10%, rgba(203, 60, 255, 0.7), transparent 9%),
+    radial-gradient(circle at 90% 25%, rgba(0, 170, 255, 0.7), transparent 8%),
+    radial-gradient(circle at 65% 85%, rgba(220, 30, 180, 0.35), transparent 15%);
+
+  filter: blur(8px);
+}
+
+.report-image-gartner h2 {
+  position: relative;
+  z-index: 1;
+
+  color: #ffffff;
+  text-align: center;
+
+  font-size: 26px;
+  line-height: 1.35;
+  font-weight: 750;
+
+  padding: 20px;
+  margin: 0;
+}
+
+.report-image-gartner h2 span {
+  font-weight: 400;
+}
+
+.report-image-gartner sup {
+  font-size: 12px;
+}
+
+
+/* Forrester Image */
+
+.report-image-forrester {
+  background:
+    radial-gradient(ellipse at 85% 20%, #007ac9 0%, transparent 40%),
+    radial-gradient(ellipse at 45% 65%, #4012a7 0%, transparent 60%),
+    linear-gradient(120deg, #15116c, #001c56, #07102d);
+}
+
+.report-image-forrester h2 {
+  color: #ffffff;
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 57px;
+  font-weight: 400;
+
+  letter-spacing: -3px;
+  margin: 0;
+}
+
+.report-image-forrester sup {
+  font-size: 12px;
+  vertical-align: top;
+}
+
+
+/* SRE Research Image */
+
+.report-image-sre {
+  background:
+    radial-gradient(ellipse at 50% -30%, #003eaa, transparent 60%),
+    linear-gradient(160deg, #020817, #000000 65%);
+}
+
+.report-image-sre::before {
+  content: "";
+
+  position: absolute;
+
+  width: 150%;
+  height: 150%;
+
+  left: -20%;
+  top: -85%;
+
+  border-radius: 50%;
+  border: 4px solid #087cff;
+
+  box-shadow:
+    0 0 12px #007bff,
+    0 0 28px #0066ff,
+    inset 0 0 15px #007bff;
+
+  transform: rotate(-12deg);
+}
+
+.report-image-sre::after {
+  content: "";
+
+  position: absolute;
+
+  width: 150%;
+  height: 150%;
+
+  left: -15%;
+  top: -90%;
+
+  border-radius: 50%;
+  border: 2px solid #4c91ff;
+
+  transform: rotate(-12deg);
+}
+
+.sre-label {
+  position: absolute;
+  top: 67px;
+
+  color: #d5d5d5;
+
+  font-size: 15px;
+  letter-spacing: 3px;
+  font-weight: 400;
+
+  z-index: 2;
+}
+
+.sre-line {
+  position: absolute;
+  top: 112px;
+
+  width: 96px;
+  height: 3px;
+
+  background: linear-gradient(90deg, #8b2be2, #1682ff);
+
+  z-index: 2;
+}
+
+.report-image-sre h2 {
+  position: relative;
+  z-index: 2;
+
+  color: #ffffff;
+
+  font-size: 34px;
+  line-height: 1.3;
+  font-weight: 700;
+
+  letter-spacing: 1px;
+  text-align: center;
+
+  margin: 45px 0 0;
+  padding: 15px;
+}
+
+
+/* =========================================
+   REPORT CONTENT
+========================================= */
+
+.report-content {
+  padding: 32px 39px 38px;
+
+  min-height: 462px;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* Report Category */
+
+.report-category {
+  color: #0866d9;
+
+  font-size: 20px;
+  font-weight: 750;
+
+  margin-bottom: 49px;
+}
+
+/* Report Title */
+
+.report-content h3 {
+  color: #080808;
+
+  font-size: 22px;
+  line-height: 1.55;
+  font-weight: 750;
+
+  margin: 0 0 34px;
+}
+
+/* Report Description */
+
+.report-content p {
+  color: #161616;
+
+  font-size: 21px;
+  line-height: 1.65;
+  font-weight: 400;
+
+  margin: 0 0 30px;
+}
+
+/* Report Link */
+
+.report-link {
+  color: #111111;
+
+  font-size: 21px;
+  font-weight: 600;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-top: auto;
+
+  padding-bottom: 8px;
+
+  border-bottom: 1px solid #777777;
+
+  cursor: pointer;
+
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.report-link span {
+  font-size: 27px;
+  line-height: 1;
+
+  transition: transform 0.3s ease;
+}
+
+.report-link:hover {
+  color: #0866d9;
+  border-color: #0866d9;
+}
+
+.report-link:hover span {
+  transform: translateX(5px);
+}
+
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+
+  .customer-reports {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+
+  .reports-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+  }
+
+  .report-content {
+    padding: 30px;
+  }
+
+  .report-image-gartner h2 {
+    font-size: 23px;
+  }
+
+  .report-content h3 {
+    font-size: 20px;
+  }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+  .customer-impact {
+    padding: 80px 25px 50px;
+  }
+
+  .customer-impact-heading {
+    font-size: 36px;
+    line-height: 1.3;
+    letter-spacing: -0.8px;
+  }
+
+  .customer-impact-description {
+    font-size: 20px;
+    margin-bottom: 32px;
+  }
+
+  .customer-impact-button {
+    font-size: 18px;
+    padding: 15px 28px;
+  }
+
+  .customer-reports {
+    padding: 65px 25px 70px;
+  }
+
+  .reports-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    max-width: 520px;
+    margin: 0 auto;
+  }
+
+  .report-image {
+    height: 275px;
+  }
+
+  .report-content {
+    min-height: 390px;
+    padding: 30px;
+  }
+
+  .report-category {
+    margin-bottom: 35px;
+  }
+
+  .report-content h3 {
+    font-size: 21px;
+  }
+
+  .report-content p {
+    font-size: 18px;
+  }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+  .customer-impact {
+    padding: 65px 20px 45px;
+  }
+
+  .customer-impact-heading {
+    font-size: 29px;
+    line-height: 1.35;
+    letter-spacing: -0.5px;
+  }
+
+  .customer-impact-heading br {
+    display: none;
+  }
+
+  .customer-impact-description {
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 28px;
+  }
+
+  .customer-impact-button {
+    font-size: 16px;
+    padding: 14px 23px;
+  }
+
+  .customer-reports {
+    padding: 55px 18px 60px;
+  }
+
+  .report-image {
+    height: 230px;
+  }
+
+  .report-image-gartner h2 {
+    font-size: 21px;
+  }
+
+  .report-image-forrester h2 {
+    font-size: 44px;
+  }
+
+  .report-image-sre h2 {
+    font-size: 25px;
+  }
+
+  .sre-label {
+    font-size: 12px;
+  }
+
+  .report-content {
+    min-height: 370px;
+    padding: 27px 25px 30px;
+  }
+
+  .report-category {
+    font-size: 18px;
+    margin-bottom: 30px;
+  }
+
+  .report-content h3 {
+    font-size: 19px;
+    line-height: 1.5;
+  }
+
+  .report-content p {
+    font-size: 17px;
+    line-height: 1.6;
+  }
+
+  .report-link {
+    font-size: 18px;
+  }
+
+}
+
+/* ==============================
+   GET STARTED SECTION
+================================ */
+
+.get-started-section {
+  width: 100%;
+  padding: 100px 40px;
+  background-color: #ffffff;
+  box-sizing: border-box;
+}
+
+/* Main Gradient Container */
+
+.get-started-container {
+  position: relative;
+  max-width: 1530px;
+  width: 100%;
+  min-height: 381px;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+  border-radius: 10px;
+
+  background:
+    radial-gradient(
+      ellipse at 35% 100%,
+      rgba(71, 224, 207, 0.85) 0%,
+      transparent 45%
+    ),
+    linear-gradient(
+      115deg,
+      #498cf8 0%,
+      #376cfb 55%,
+      #0755f5 100%
+    );
+
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.14);
+}
+
+/* Decorative Gradient Effect */
+
+.get-started-container::before {
+  content: "";
+  position: absolute;
+
+  width: 65%;
+  height: 100%;
+
+  top: -45%;
+  left: 25%;
+
+  background: linear-gradient(
+    130deg,
+    rgba(255, 255, 255, 0.16),
+    transparent 65%
+  );
+
+  transform: rotate(-10deg);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+/* Content */
+
+.get-started-content {
+  position: relative;
+  z-index: 1;
+
+  width: 100%;
+  padding: 60px 20px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  color: #ffffff;
+}
+
+/* Heading */
+
+.get-started-content h2 {
+  margin: 0 0 25px;
+
+  font-size: 48px;
+  font-weight: 750;
+  line-height: 1.2;
+
+  color: #ffffff;
+  letter-spacing: -0.8px;
+}
+
+/* Description */
+
+.get-started-content p {
+  margin: 0 0 43px;
+
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.5;
+
+  color: #ffffff;
+}
+
+/* CTA Button */
+
+.get-started-button {
+  min-width: 228px;
+  min-height: 64px;
+
+  padding: 15px 30px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 2px solid #ffffff;
+  border-radius: 11px;
+
+  color: #ffffff;
+  background: transparent;
+
+  font-size: 21px;
+  font-weight: 600;
+  text-decoration: none;
+
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+/* Button Hover */
+
+.get-started-button:hover {
+  background-color: #ffffff;
+  color: #1766f5;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+/* Tablets */
+
+@media (max-width: 1024px) {
+
+  .get-started-section {
+    padding: 80px 30px;
+  }
+
+  .get-started-container {
+    min-height: 340px;
+  }
+
+  .get-started-content h2 {
+    font-size: 40px;
+  }
+
+  .get-started-content p {
+    font-size: 19px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+  .get-started-section {
+    padding: 55px 18px;
+  }
+
+  .get-started-container {
+    min-height: 300px;
+    border-radius: 9px;
+  }
+
+  .get-started-content {
+    padding: 45px 18px;
+  }
+
+  .get-started-content h2 {
+    font-size: 30px;
+    margin-bottom: 18px;
+    letter-spacing: -0.5px;
+  }
+
+  .get-started-content p {
+    font-size: 16px;
+    margin-bottom: 30px;
+  }
+
+  .get-started-button {
+    min-width: 190px;
+    min-height: 54px;
+    font-size: 17px;
+    border-radius: 9px;
+  }
+}
+
+/* Small Mobile */
+
+@media (max-width: 380px) {
+
+  .get-started-content h2 {
+    font-size: 26px;
+  }
+
+  .get-started-content p {
+    font-size: 14px;
+  }
+
+}

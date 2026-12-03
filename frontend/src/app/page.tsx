@@ -5,6 +5,7 @@ import Hero from "../components/Hero";
 import TrustedPartners from "../components/trustedpartners";
 import Unified from "../components/unified";
 import Observelity from "../components/Observelity";
+import CustomerImpact from "../components/CustomerImpact";
 import Footer from "../components/footer";
 
 export default function HomePage() {
@@ -29,6 +30,9 @@ export default function HomePage() {
 
         {/* Observelity Section */}
         <Observelity />
+
+        {/* Customer Impact Section */}
+        <CustomerImpact />
 
       </main>
 
