@@ -1,4 +1,4 @@
-
+import Link from "next/link";
 import "./footer.css";
 
 const footerColumns = [
@@ -116,13 +116,23 @@ export default function Footer() {
             </h3>
 
             <ul className="footer-list">
+
+            {/* special links */}
+
               {column.links.map((link) => (
                 <li key={link}>
-                  <a href="#" className="footer-link">
-                    {link}
-                  </a>
+                  {column.title === "ABOUT" && link === "Overview" ? (
+                    <Link href="/?page=about-overview" className="footer-link">
+                      {link}
+                    </Link>
+                  ) : (
+                    <a href="#" className="footer-link">
+                      {link}
+                    </a>
+                  )}
                 </li>
               ))}
+              
             </ul>
 
           </div>
