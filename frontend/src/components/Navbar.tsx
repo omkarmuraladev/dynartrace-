@@ -9,7 +9,7 @@ import {
   X,
 } from "lucide-react";
 
-import "./Navbar.css";
+import "../styles/Navbar.css";
 
 const navigationMenus = {
   Platform: [

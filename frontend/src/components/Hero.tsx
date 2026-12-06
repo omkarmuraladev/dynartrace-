@@ -3,7 +3,7 @@
 import React from "react";
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
-import "./Hero.css";
+import "../styles/Hero.css";
 
 export default function Hero() {
   return (

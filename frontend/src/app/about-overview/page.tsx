@@ -1,6 +1,6 @@
 
 import React from "react";
-import "./aboutoverview.css";
+import "../../styles/aboutoverview.css";
 
 const AboutOverview: React.FC = () => {
   return (

@@ -1,6 +1,6 @@
 
 import React from "react";
-import "./customerimpact.css";
+import "../styles/customerimpact.css";
 
 const CustomerImpact: React.FC = () => {
   return (

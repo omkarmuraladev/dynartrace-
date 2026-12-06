@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import "./trustedpartners.css";
+import "../styles/trustedpartners.css";
 
 const platformItems = [
   {

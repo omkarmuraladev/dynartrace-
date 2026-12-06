@@ -1,5 +1,5 @@
 import React from "react";
-import "./Observelity.css";
+import "../styles/Observelity.css";
 
 const Observelity: React.FC = () => {
   return (

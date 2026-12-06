@@ -1,6 +1,6 @@
 
 import React from "react";
-import "./unified.css";
+import "../styles/unified.css";
 
 // Technology logos
 const technologyLogos = [

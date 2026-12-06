@@ -1,5 +1,5 @@
 import Link from "next/link";
-import "./footer.css";
+import "../styles/footer.css";
 
 const footerColumns = [
   {
@@ -122,7 +122,7 @@ export default function Footer() {
               {column.links.map((link) => (
                 <li key={link}>
                   {column.title === "ABOUT" && link === "Overview" ? (
-                    <Link href="/?page=about-overview" className="footer-link">
+                    <Link href="/about-overview" className="footer-link">
                       {link}
                     </Link>
                   ) : (

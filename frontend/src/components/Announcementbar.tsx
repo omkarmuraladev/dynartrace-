@@ -1,5 +1,5 @@
 import Link from "next/link";
-import "./Announcementbar.css";
+import "../styles/Announcementbar.css";
 
 const AnnouncementBar = () => {
   return (
